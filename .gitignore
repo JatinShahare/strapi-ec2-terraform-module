@@ -1,0 +1,15 @@
+# Terraform
+.terraform/
+terraform.tfstate
+terraform.tfstate.*
+terraform/keys/
+
+# SSH Keys
+*.pem
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+
