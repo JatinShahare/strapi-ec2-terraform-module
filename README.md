@@ -6,8 +6,7 @@ This repository demonstrates how to provision an AWS EC2 instance using Terrafor
 
 ## Demo Video
 
-Loom Walkthrough: <ADD_LOOM_VIDEO_LINK_HERE>
-
+Loom Walkthrough: https://www.loom.com/share/12588a45cd5e4ee59d8e562b2709dc11
 ---
 
 ## Overview
@@ -32,31 +31,6 @@ The project includes:
 - Public IP addressing
 
 ---
-
-## Repository Structure
-
-terraform/
-├── main.tf
-├── providers.tf
-├── variables.tf
-├── outputs.tf
-├── terraform.tfvars.example
-├── modules/
-│ ├── keypair/
-│ │ ├── main.tf
-│ │ ├── variables.tf
-│ │ └── outputs.tf
-│ └── ec2/
-│ ├── main.tf
-│ ├── variables.tf
-│ └── outputs.tf
-├── keys/ # Generated locally (gitignored)
-└── .terraform/ # Terraform cache (gitignored)
-
-
-
----
-
 ## Terraform Configuration
 
 ### Initialize Terraform
