@@ -54,15 +54,6 @@ terraform/
 └── .terraform/ # Terraform cache (gitignored)
 
 
----
-
-## Prerequisites
-
-- AWS Account
-- AWS CLI configured
-- Terraform version 1.4 or higher
-- Git
-- SSH client
 
 ---
 
